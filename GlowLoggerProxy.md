@@ -7,7 +7,7 @@ Glow Logger Proxy requires the .NET Framework 4.5 and is available [here](https:
 
 # Details #
 
-![http://ember-plus.googlecode.com/svn/wiki/GlowLoggerProxy.png](http://ember-plus.googlecode.com/svn/wiki/GlowLoggerProxy.png)
+![Glow Logger Proxy](images/GlowLoggerProxy.png)
 
 After pressing the **Start** button, the application basically does the following:
 
