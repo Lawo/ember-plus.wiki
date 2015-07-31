@@ -19,4 +19,3 @@ Feel free to implement Ember+ in your devices. It's there now, the base of it ha
 [Here is a list of companies that are already using Ember+.](Companies)
 
 Enjoy!
-<p align='right'><i>Stefan Ledergerber, Director R&D Lawo Group</i></p>
