@@ -1,11 +1,11 @@
-# Introduction #
+# Introduction
 
 Glow Logger Proxy is a Windows application that acts as a middleman between an Ember+ consumer and a provider by forwarding traffic received from either party to the other one and logging all messages into an XML log file.
 
 Glow Logger Proxy requires the .NET Framework 4.5 and is available [here](https://drive.google.com/uc?id=0B8xV96MSXVvqUDZFYnN0b3hVWDQ&export=download).
 
 
-# Details #
+# Details
 
 ![Glow Logger Proxy](images/GlowLoggerProxy.png)
 
@@ -18,6 +18,6 @@ After pressing the **Start** button, the application basically does the followin
   1. The received bytes are also fed into a logger which writes a log file to the folder entered in **Log Folder**. A new file is created for each connection.
 
 
-# Feedback #
+# Feedback
 
 Please ask questions in the [forum](https://groups.google.com/forum/#!forum/ember-plus-discuss) and file bugs and feature requests with the [issue tracker](../issues).
