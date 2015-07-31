@@ -1,7 +1,7 @@
 ## Internal Links
 
 ### Documentation
-* [Release Notes](Release-Notes)
+* [Releases](../releases)
 * [Ember+ Schema Registry](Schemas)
 
 ### Development Tools
