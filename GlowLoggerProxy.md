@@ -20,4 +20,4 @@ After pressing the **Start** button, the application basically does the followin
 
 # Feedback #
 
-Please ask questions in the [forum](https://groups.google.com/forum/#!forum/ember-plus-discuss) and file bugs and feature requests with the [issue tracker](http://code.google.com/p/ember-plus/issues/list).
+Please ask questions in the [forum](https://groups.google.com/forum/#!forum/ember-plus-discuss) and file bugs and feature requests with the [issue tracker](../issues).
