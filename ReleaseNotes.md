@@ -40,10 +40,10 @@ Apart from this new feature this release also contains numerous fixes and stabil
   * Added equality operators for some of the enum-wrapper types.
 
 ### Fixes ###
-  * Fixed [issue #13](https://code.google.com/p/ember-plus/issues/detail?id=#13), by changing the visibility of the default constructor of `GlowRootElementCollection` and setting the root tag in the default constructor.
-  * Fixed [issue #14](https://code.google.com/p/ember-plus/issues/detail?id=#14) by replacing the standard container with a more suitable alternative and storing the stack elements by value.
-  * Fixed [issue #15](https://code.google.com/p/ember-plus/issues/detail?id=#15) by Replacing C++11 specific constructs in libember with their C++03 equivalents and changing the C++ language standard on non-Windows platforms from C++11 to C++03.
-  * Fixed [issue #17](https://code.google.com/p/ember-plus/issues/detail?id=#17), pass (type-erased) iterator by const-reference, because copying it is expensive.
+  * Fixed [issue #13](../issues/13), by changing the visibility of the default constructor of `GlowRootElementCollection` and setting the root tag in the default constructor.
+  * Fixed [issue #14](../issues/14) by replacing the standard container with a more suitable alternative and storing the stack elements by value.
+  * Fixed [issue #15](../issues/15) by Replacing C++11 specific constructs in libember with their C++03 equivalents and changing the C++ language standard on non-Windows platforms from C++11 to C++03.
+  * Fixed [issue #17](../issues/17), pass (type-erased) iterator by const-reference, because copying it is expensive.
   * Fixed macro to generate type-traits, which was causing errors under GCC.
   * Fixed `GlowTupleItemDescription::type()` always returning `ParameterType::None`.
   * Fixed a lot of warnings at high warning levels.
@@ -56,7 +56,7 @@ Apart from this new feature this release also contains numerous fixes and stabil
   * Declared `GlowRootElementCollection::create()` as deprecated.
   * Corrected target prefix for libember and libember\_slim to avoid the double "liblib" prefix on Unix like systems.
   * Modified linker options to set RPATH to '.' on Unix like systems.
-  * Added (currently failing) test for [issue #6](https://code.google.com/p/ember-plus/issues/detail?id=#6).
+  * Added (currently failing) test for [issue #6](../issues/6).
 
 
 ## Ember+ SDK 1.4.0 Release Notes ##
