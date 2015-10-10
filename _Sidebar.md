@@ -5,7 +5,7 @@
 * [Ember+ Schema Registry](Schemas)
 
 ### Development Tools
-* [Glow Logger Proxy](Glow-Logger-Proxy)
+* [Glow Analyzer Proxy](Glow-Analyzer-Proxy)
 
 ### Miscellanea
 * [Companies using Ember+](Companies)
