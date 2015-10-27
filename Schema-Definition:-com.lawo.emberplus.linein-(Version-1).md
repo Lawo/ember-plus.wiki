@@ -22,9 +22,9 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 
 # Rules
 
-1. An _Ember+_ node that implements this schema **MUST** contain the following parameters:
+An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
-    **Name:** `Gain`  
+1.  **Name:** `Gain`  
     **Type:** INTEGER  
     **Access:** Read / Write  
     The actual preamp gain without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. For easier use by clients it is strongly advised to also specify the `Minimum` and `Maximum` attributes.
