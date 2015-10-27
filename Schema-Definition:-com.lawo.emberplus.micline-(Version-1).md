@@ -1,6 +1,6 @@
 # General
 
-This schema is intended to provide a standard way for an _Ember+_ provider to publish data for microphone preamps.
+This schema is intended to provide a standard way for an _Ember+_ provider to publish data for analog inputs to which both microphones or line level equipment may be connected.
 
 # Changes
 
