@@ -4,4 +4,5 @@ This page lists all public Ember+ schema definitions.
 
   * [de.l-s-b.emberplus.identity](attachments/Ember+%20Schema%20-%20Identity.pdf)
   * [de.l-s-b.emberplus.datetime](attachments/Ember+%20Schema%20-%20DateTime.pdf)
-  * [[com.lawo.emberplus.microphone.preamp (v1)|Schema-Definition:-com.lawo.emberplus.microphone.preamp-(Version-1)]] 
+  * [[com.lawo.emberplus.microphone.preamp (v1)|Schema-Definition:-com.lawo.emberplus.microphone.preamp-(Version-1)]]
+  * [[com.lawo.emberplus.linein (v1)|Schema-Definition:-com.lawo.emberplus.linein-(Version-1)]] 
