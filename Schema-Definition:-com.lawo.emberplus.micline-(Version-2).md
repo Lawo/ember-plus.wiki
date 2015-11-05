@@ -60,7 +60,7 @@ This parameter primarily serves as a point of reference at which meta informatio
     A node that **MUST** contain the following parameters:
 
     1.  **Name:** `Gain`  
-        **Type:** INTEGER  
+        **Type:** `INTEGER`  
         **Access:** Read Only
         The current preamp gain without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.  
 This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the line gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.
