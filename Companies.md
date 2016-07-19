@@ -22,6 +22,7 @@
   * [Solid State Logic](http://solid-state-logic.com)
   * [Stagetec](http://www.stagetec.com)
   * [Trilogy](http://www.trilogycomms.com)
+  * [TSL Products](http://www.tslproducts.com)
   * [coolux Media Systems](http://www.coolux.de)
 
 ### The following companies are said to use Ember+: ###
