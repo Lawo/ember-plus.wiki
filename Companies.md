@@ -12,7 +12,7 @@
   * [BFE](http://www.bfe-systemhaus.de)
   * [Stagetec](http://www.stagetec.com)
   * [Ihse](http://www.ihse.de)
-  * BY-Systems
+  * [BY-Systems](http://www.by-systems.be)
   * [Trilogy](http://www.trilogycomms.com)
   * [EVS](http://www.evs.com)
   * [Solid State Logic](http://solid-state-logic.com)
