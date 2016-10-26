@@ -1,6 +1,7 @@
 ### The following companies are using Ember+: ###
 
   * [ALC NetworX](http://www.alcnetworx.de)
+  * [AVT Audio Video Technologies GmbH](http://www.avt-nbg.de)
   * [BFE](http://www.bfe-systemhaus.de)
   * [BY-Systems](http://www.by-systems.be)
   * [DHD Audio](http://www.dhd-audio.de)
