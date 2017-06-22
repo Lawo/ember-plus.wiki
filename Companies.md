@@ -19,6 +19,7 @@
   * [Mosart](http://www.mosart.no)
   * [Orban](http://www.orban.com)
   * [Riedel](http://www.riedel.net)
+  * [radio42](http://www.radio42.com/)
   * [SLG Broadcast](http://www.slgbroadcast.com)
   * [Solid State Logic](http://solid-state-logic.com)
   * [Stagetec](http://www.stagetec.com)
