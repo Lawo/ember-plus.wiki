@@ -142,6 +142,7 @@ Please note that:
 
 Setting `LineMode` to `True` results in the following changes:
 
+    MicLine.LineMode = True
     MicLine.EffectiveGain = -20
 
 Toggling the `LineMode` switches the node into line mode, therefor the `Line.Gain` is now the current gain, which is reflected by the corresponding change of `EffectiveGain`.
