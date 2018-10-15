@@ -52,5 +52,5 @@ An _Ember+_ node that implements this schema **MAY** contain the following param
 
 4.  **Name:** `EffectiveGain`  
     **Type:** INTEGER  
-    **Access:** Read Only
+    **Access:** Read Only  
     The effective gain currently applied by this preamp including offsets caused by padding or other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB.
