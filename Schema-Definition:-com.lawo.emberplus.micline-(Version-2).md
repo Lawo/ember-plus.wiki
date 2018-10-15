@@ -76,7 +76,7 @@ In addition, an _Ember+_ node that implements this schema **MUST** contain the f
 2.  **Name:** `UniGain`  
     **Type:** `INTEGER`  
     **Access:** Read / Write    
-    The `LineMode` dependent preamp gain gain to apply, without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. Please see the Nodes section below for further semantics associated with this parameter.
+    The `LineMode` dependent preamp gain gain to apply, without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. Please see the Notes section below for further semantics associated with this parameter.
 
 3.  **Name:** `EffectiveGain`  
     **Type:** `INTEGER`  
