@@ -23,6 +23,7 @@
   * [SLG Broadcast](http://www.slgbroadcast.com)
   * [Solid State Logic](http://solid-state-logic.com)
   * [Stagetec](http://www.stagetec.com)
+  * [Technica Del Arte](https://www.technicadelarte.com)
   * [Trilogy](http://www.trilogycomms.com)
   * [TSL Products](http://www.tslproducts.com)
   * [coolux Media Systems](http://www.coolux.de)
