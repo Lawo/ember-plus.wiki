@@ -12,7 +12,6 @@
   * [GrassValley (Ignite)](http://www.grassvalley.com/products/ignite)
   * [Ihse](http://www.ihse.de)
   * [Jünger](http://www.junger-audio.com)
-  * [L-S-B Broadcast Technologies](http://www.l-s-b.de)
   * [LES Switzerland](http://www.lawo.ch)
   * [Lawo](http://www.lawo.de)
   * [Mandozzi](http://www.mandozzi.ch/en/index.php)
