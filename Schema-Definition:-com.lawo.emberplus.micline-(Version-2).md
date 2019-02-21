@@ -34,9 +34,9 @@ An _Ember+_ node that implements this schema **MUST** contain two subnodes:
     A node that **MUST** contain the following parameters:
 
     1.  **Name:** `Gain`  
-    **Type:** `INTEGER`  
+    **Type:** `REAL`  
     **Access:** Read Only  
-    The current preamp gain without any offsets caused by padding or other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.  
+    The current preamp gain in dB without any offsets caused by padding or other factors. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.  
 This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the microphone gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.
 
     In addition the node **MAY** contain the following parameters:
@@ -60,9 +60,9 @@ This parameter primarily serves as a point of reference at which meta informatio
     A node that **MUST** contain the following parameters:
 
     1.  **Name:** `Gain`  
-        **Type:** `INTEGER`  
+        **Type:** `REAL`  
         **Access:** Read Only
-        The current preamp gain without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.  
+        The current preamp gain in dB without any offsets caused by other factors. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.
 This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the line gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.
 
 
@@ -74,18 +74,18 @@ In addition, an _Ember+_ node that implements this schema **MUST** contain the f
     A switch indicating whether this Mic/Line node is currently in line mode (`TRUE`) or in microphone mode (`FALSE`). 
 
 2.  **Name:** `UniGain`  
-    **Type:** `INTEGER`  
+    **Type:** `REAL`  
     **Access:** Read / Write    
-    The `LineMode` dependent preamp gain gain to apply, without any offsets caused by other factors. If the integral value given here is not a dB representation, the `Formula` attribute must be specified and contain the formula required to transform the integral value into dB. Please see the Notes section below for further semantics associated with this parameter.
+    The `LineMode` dependent preamp gain in dB to apply, without any offsets caused by other factors. Please see the Notes section below for further semantics associated with this parameter.
 
 3.  **Name:** `EffectiveGain`  
-    **Type:** `INTEGER`  
+    **Type:** `REAL`  
     **Access:** Read Only
-    The effective gain currently applied depending on the setting of `LineMode` and including offsets caused by padding or other factors.  
+    The effective gain in dB currently applied depending on the setting of `LineMode` and including offsets caused by padding or other factors.  
 
 # Notes
 
-The `UniGain` value serves a the singular point at which the gain for either the microphone or the line preamp. Its `Minimum` and `Maximum` must be set so that the spanned interval includes the intervals of the individual Microphone and Line Gains. If `Minimum` and/or `Maximum` is unspecified for either of the three nodes it is considered unbounded. All values within the valid minimum and maximum must be accepted, and subsequently returned unmodified when read. More specifically the value must not be clipped due to constraints of the actual hardware preamp determined by the current setting of `LineMode`.
+The `UniGain` value serves a the singular point at which the gain for either the microphone or the line preamp. Its `Minimum` and `Maximum` must be set so that the spanned interval includes the intervals of the parameters `Microphone.Gain` and `Line.Gain`. If `Minimum` and/or `Maximum` is unspecified for either of the three nodes it is considered unbounded. All values within the valid minimum and maximum must be accepted, and subsequently returned unmodified when read. More specifically the value must not be clipped due to constraints of the actual hardware preamp determined by the current setting of `LineMode`.
 
 Any value set here must copied to `Microphone.Gain` and `Line.Gain` with individual clipping applied.
 
