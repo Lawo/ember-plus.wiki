@@ -36,8 +36,9 @@ An _Ember+_ node that implements this schema **MUST** contain two subnodes:
     1.  **Name:** `Gain`  
     **Type:** `REAL`  
     **Access:** Read Only  
-    The current preamp gain in dB without any offsets caused by padding or other factors. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.  
-This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the microphone gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.
+    The current preamp gain in dB without any offsets caused by padding or other factors.  
+This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the microphone gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.  
+Please see the Notes section below for further semantics associated with this parameter.
 
     In addition the node **MAY** contain the following parameters:
 
@@ -62,9 +63,9 @@ This parameter primarily serves as a point of reference at which meta informatio
     1.  **Name:** `Gain`  
         **Type:** `REAL`  
         **Access:** Read Only
-        The current preamp gain in dB without any offsets caused by other factors. It is strongly advised to also specify the `Minimum` and `Maximum` attributes.
-This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the line gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.
-
+        The current preamp gain in dB without any offsets caused by other factors.  
+This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the line gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.  
+Please see the Notes section below for further semantics associated with this parameter.
 
 In addition, an _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
