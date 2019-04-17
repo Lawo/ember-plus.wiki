@@ -4,6 +4,7 @@
   * [AVT Audio Video Technologies GmbH](http://www.avt-nbg.de)
   * [BFE](http://www.bfe-systemhaus.de)
   * [BY-Systems](http://www.by-systems.be)
+  * [coolux Media Systems](http://www.coolux.de)
   * [DHD Audio](http://www.dhd-audio.de)
   * [DSA Volgmann](http://www.dsa-volgmann.de)
   * [Dimetis](http://www.dimetis.de/)
@@ -25,7 +26,6 @@
   * [Technica Del Arte](https://www.technicadelarte.com)
   * [Trilogy](http://www.trilogycomms.com)
   * [TSL Products](http://www.tslproducts.com)
-  * [coolux Media Systems](http://www.coolux.de)
 
 ### The following companies are said to use Ember+: ###
 
