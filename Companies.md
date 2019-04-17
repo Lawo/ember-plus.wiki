@@ -1,4 +1,5 @@
-### The following companies are using Ember+: ###
+### The following companies are using Ember+ ###
+
   * [2wcom Systems GmbH](http://www.2wcom.com/)
   * [ALC NetworX](http://www.alcnetworx.de)
   * [AVT Audio Video Technologies GmbH](http://www.avt-nbg.de)
@@ -27,7 +28,7 @@
   * [Trilogy](http://www.trilogycomms.com)
   * [TSL Products](http://www.tslproducts.com)
 
-### The following companies are said to use Ember+: ###
+### The following companies are said to use Ember+ ###
 
   * [NTP](http://www.ntp.dk)
   * [Skyline (DataMiner)](http://www.skyline.be)
