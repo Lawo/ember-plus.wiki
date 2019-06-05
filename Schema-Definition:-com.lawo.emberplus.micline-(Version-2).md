@@ -60,7 +60,7 @@ Please see the Notes section below for further semantics associated with this pa
 
     1.  **Name:** `Gain`  
         **Type:** `REAL`  
-        **Access:** Read Only
+        **Access:** Read Only  
         The current preamp gain in dB without any offsets caused by other factors.  
 This parameter primarily serves as a point of reference at which meta information, such as `Minimum` or `Maximum` specific to the line gain, can be attached. To actually change the input gain, see the parameter `UniGain` below.  
 Please see the Notes section below for further semantics associated with this parameter.
@@ -79,7 +79,7 @@ In addition, an _Ember+_ node that implements this schema **MUST** contain the f
 
 3.  **Name:** `EffectiveGain`  
     **Type:** `REAL`  
-    **Access:** Read Only
+    **Access:** Read Only  
     The effective gain in dB currently applied depending on the setting of `LineMode` and including offsets caused by padding or other factors.  
 
 # Notes
