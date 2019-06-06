@@ -27,4 +27,4 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
 1.  **Name:** `Gain`  
     **Type:** REAL  
     **Access:** Read Only or Read / Write  
-    The actual analog gain in dB without any offsets caused by other factors. If this parameter is not controllable per signal the global, possibly fixed gain must be reported here in Read Only mode. If this parameter is controllable per signal and thus writable the `Minimum` and `Maximum` attributes must be specified.
+    The gain in dB relative to the analogue full-scale level, without any offsets caused by other factors. If this parameter is controllable per signal and thus writable the `Minimum` and `Maximum` attributes must be specified.
