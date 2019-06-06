@@ -36,12 +36,6 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
    If this parameter is set to `true` the input is muted and all incoming audio data is discarded.  
    If this parameter is set to `false` the incoming data must be handled according to the specification and the settings of other parameters described in this schema and supported by the underlying hardware.
 
-3. **Name:** `IgnoreValid`  
-   **Type:** `BOOLEAN`  
-   **Access:** Read Only or Read / Write  
-   If this parameter is set to `true` the validity (V) bit in AES3 subframes is ignored and all data is considered a valid audio stream.  
-   If this parameter is set to `false` the validity (V) bit in AES3 subframe must be handled according to the specification.
-
 In addition an _Ember+_ node that implements this schema **MAY** contain a subset of the following parameters, if the underlying hardware supports them:
 
 1. **Name:** `Locked`  
@@ -53,9 +47,15 @@ In addition an _Ember+_ node that implements this schema **MAY** contain a subse
 2. **Name:** `Consumer`  
    **Type:** `BOOLEAN`  
    **Access:** Read Only  
-   If this parameter is set to `true` the consumer flags is set in the AES3 data stream.  
+   If this parameter is set to `true` the consumer flag is set in the AES3 data stream.  
    If this parameter is set to `false` the consumer flag is not set in the AES3 data stream.
    Please note that value of this parameter has no meaning, if the `Locked` parameter is available and it indicates the input is not currently locked to an AES3 data stream.
+
+3. **Name:** `IgnoreValid`  
+   **Type:** `BOOLEAN`  
+   **Access:** Read / Write  
+   If this parameter is set to `true` the validity (V) bit in AES3 subframes is ignored and all data is considered a valid audio stream.  
+   If this parameter is set to `false` the validity (V) bit in AES3 subframe must be handled according to the specification.
 
 # Notes
 
