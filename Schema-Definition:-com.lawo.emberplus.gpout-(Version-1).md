@@ -33,7 +33,7 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
 
 3. **Name:** `PulseTime`  
    **Type:** `INTEGER`  
-   **Access:** Read / Write
+   **Access:** Read / Write. 
    This parameter may either be `0` indicate that current state of the output is held indefinitely until `State` is explicitly changed to a different value, or it may be a non-negative number that specifies the duration in milliseconds of the pulse triggered by changing `State` to `1`. Once this duration has passed the `State` parameter is automatically changed back to `0` to correctly reflect the non-signaled state of the output.
 
 2. **Name:** `Invert`  
