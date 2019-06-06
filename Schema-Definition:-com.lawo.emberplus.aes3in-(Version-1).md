@@ -24,11 +24,11 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 
 An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
-1. **Name:** `IgnoreValid`  
+1. **Name:** `Src`  
    **Type:** `BOOLEAN`  
    **Access:** Read Only or Read / Write  
-   If this parameter is set to `true` the validity (V) bit in AES3 subframes is ignored and all data is considered a valid audio stream.  
-   If this parameter is set to `false` the validity (V) bit in AES3 subframe must be handled according to the specification.
+   If this parameter is set to `true` sample rate conversion is performed on the input stream.  
+   If this parameter is set to `false` no sample rate conversion is performed on the input stream.
 
 2. **Name:** `Mute`  
    **Type:** `BOOLEAN`  
@@ -36,11 +36,11 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
    If this parameter is set to `true` the input is muted and all incoming audio data is discarded.  
    If this parameter is set to `false` the incoming data must be handled according to the specification and the settings of other parameters described in this schema and supported by the underlying hardware.
 
-3. **Name:** `Src`  
+3. **Name:** `IgnoreValid`  
    **Type:** `BOOLEAN`  
    **Access:** Read Only or Read / Write  
-   If this parameter is set to `true` sample rate conversion is performed on the input stream.  
-   If this parameter is set to `false` no sample rate conversion is performed on the input stream.
+   If this parameter is set to `true` the validity (V) bit in AES3 subframes is ignored and all data is considered a valid audio stream.  
+   If this parameter is set to `false` the validity (V) bit in AES3 subframe must be handled according to the specification.
 
 In addition an _Ember+_ node that implements this schema **MAY** contain a subset of the following parameters, if the underlying hardware supports them:
 
