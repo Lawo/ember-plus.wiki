@@ -24,6 +24,14 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 
 An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
+1. **Name:** `Mute`  
+   **Type:** `BOOLEAN`  
+   **Access:** Read / Write  
+   A switch indicating whether or not the output is muted.  
+
+
+An _Ember+_ node that implements this schema **MAY** contain the following parameters:
+
 1. **Name:** `ChannelStatusMode`  
    **Type:** `ENUMERATION`  
    **Access:** Read / Write  
@@ -31,11 +39,6 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
    * `0` - Indicate consumer use of channel status block.
    * `1` - Indicate professional use of channel status block.
    * `2` - Keep the channel status block as is. Please see the Notes section below for further details regarding this setting.
-
-2. **Name:** `Mute`  
-   **Type:** `BOOLEAN`  
-   **Access:** Read / Write  
-   A switch indicating whether or not the output is muted.  
 
 # Notes
 
