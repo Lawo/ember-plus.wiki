@@ -47,7 +47,7 @@ In addition an _Ember+_ node that implements this schema **MAY** contain a subse
 1. **Name:** `Locked`  
    **Type:** `BOOLEAN`  
    **Access:** Read Only  
-   If this parameter is set to `true` this input is set locked to an AES3 data stream.  
+   If this parameter is set to `true` this input is locked to an AES3 data stream.  
    If this parameter is set to `false` this input is not locked to an AES3 data stream.
 
 2. **Name:** `Consumer`  
