@@ -24,13 +24,13 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 
 An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
-1. **Name:** `SetConsumerFlag`  
+1. **Name:** `ChannelStatusMode`  
    **Type:** `ENUMERATION`  
    **Access:** Read / Write  
-   This parameter my take one of three values that determine if and how the bit 0 of byte 0 of the channel status data should be set:  
-   * `0` - Set the bit to `0` indicating consumer use of channel status block.
-   * `1` - Set the bit to `1` indicating professional use of channel status block.
-   * `2` - Keep the bit as is. Please see the Notes section below for further details regarding this setting.
+   This parameter may take one of three values that determine how the channel status data should be populated:  
+   * `0` - Indicate consumer use of channel status block.
+   * `1` - Indicate professional use of channel status block.
+   * `2` - Keep the channel status block as is. Please see the Notes section below for further details regarding this setting.
 
 2. **Name:** `Mute`  
    **Type:** `BOOLEAN`  
@@ -41,4 +41,4 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
 
 Even though both parameters, whose presence is mandated by this schema must be writable, it is at the discretion of the provider which values it accepts. This can be used to cater to limited support by the underlying hardware.
 
-The special value `2` for the `SetConsumerFlag` parameter is intended to be able to pass through incoming AES3 data streams unaltered. If the data stream serving this output provides to means to automatically determine a sensible value for the consumer flag the value of `2` for this parameter should be treated as if the parameter was set to `1`.
+The special value `2` for the `ChannelStatusMode` parameter is intended to be able to pass through incoming AES3 data streams unaltered. If the data stream serving this output provides no means to automatically determine a sensible value for the channel status block the value of `2` for this parameter should be treated as if the parameter was set to `1`.
