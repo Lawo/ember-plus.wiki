@@ -25,13 +25,15 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
 1. **Name:** `State`  
-   **Type:** `ENUMERATION`  
+   **Type:** `BOLLEAN`  
    **Access:** Read / Write  
-   This parameter may take one of two values that determine the state of the output:  
-   * `0` - Set the output to its non-signaled state.
-   * `1` - Set the output to its signaled state.
+   This parameter determines the current state of the output:  
+   * `false` - Set the output to its non-signaled state.
+   * `true` - Set the output to its signaled state.
 
-3. **Name:** `PulseTime`  
+An _Ember+_ node that implements this schema **MAY** contain the following parameters:
+
+1. **Name:** `PulseTime`  
    **Type:** `INTEGER`  
    **Access:** Read / Write  
    This parameter may either be `0` indicate that current state of the output is held indefinitely until `State` is explicitly changed to a different value, or it may be a non-negative number that specifies the duration in milliseconds of the pulse triggered by changing `State` to `1`. Once this duration has passed the `State` parameter is automatically changed back to `0` to correctly reflect the non-signaled state of the output.
