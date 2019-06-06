@@ -6,6 +6,8 @@ This page lists all public Ember+ schema definitions.
   * [de.l-s-b.emberplus.datetime](attachments/Ember+%20Schema%20-%20DateTime.pdf)
   * [[com.lawo.emberplus.aes3in|Schema-Definition:-com.lawo.emberplus.aes3in-(Version-1)]] 
   * [[com.lawo.emberplus.aes3out|Schema-Definition:-com.lawo.emberplus.aes3out-(Version-1)]] 
+  * [[com.lawo.emberplus.gpin|Schema-Definition:-com.lawo.emberplus.gpin-(Version-1)]] 
+  * [[com.lawo.emberplus.gpout|Schema-Definition:-com.lawo.emberplus.gpout-(Version-1)]] 
   * [[com.lawo.emberplus.linein|Schema-Definition:-com.lawo.emberplus.linein-(Version-1)]] 
   * [[com.lawo.emberplus.lineout|Schema-Definition:-com.lawo.emberplus.lineout-(Version-1)]] 
   * com.lawo.emberplus.micline 
