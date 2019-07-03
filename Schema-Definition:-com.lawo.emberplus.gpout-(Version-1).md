@@ -31,7 +31,7 @@ An _Ember+_ node that implements this schema **MUST** contain the following para
    * `false` - Set the output to its non-signaled state.
    * `true` - Set the output to its signaled state.
 
-An _Ember+_ node that implements this schema **MAY** contain the following parameters:
+An _Ember+_ node that implements this schema **MAY** contain a sub node named `Config` that **MAY** contain any of the following parameters:
 
 1. **Name:** `PulseTime`  
    **Type:** `INTEGER`  
