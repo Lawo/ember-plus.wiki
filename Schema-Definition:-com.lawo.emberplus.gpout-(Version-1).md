@@ -25,7 +25,7 @@ This schema defines the layout of an _Ember+_ node, defining the parameters it m
 An _Ember+_ node that implements this schema **MUST** contain the following parameters:
 
 1. **Name:** `State`  
-   **Type:** `BOLLEAN`  
+   **Type:** `BOOLEAN`  
    **Access:** Read / Write  
    This parameter determines the current state of the output:  
    * `false` - Set the output to its non-signaled state.
