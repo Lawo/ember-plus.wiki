@@ -26,13 +26,13 @@ An _Ember+_ node that implements this schema **MUST** contain two parameters:
 
 1.  **Name:** `startup`  
 **Type:** `STRING`  
-**Access:** Read Only or Read / Write 
+**Access:** Read Only or Read / Write  
 The initial label of this entity, intended to be provided by the system and not supposed to be changed by the user.
 This label can be used as a reference to find the entity, whatever are the possible ways for the user to give it a user-defined label.
 
 2.  **Name:** `user`  
 **Type:** `STRING`  
-**Access:** Read Only or Read / Write
+**Access:** Read Only or Read / Write  
 The user-defined label of this entity, intended to be provided and modified by the user.
 
 In addition the node **MAY** contain any additional parameters.
