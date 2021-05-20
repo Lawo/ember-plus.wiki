@@ -14,3 +14,4 @@ This page lists all public Ember+ schema definitions.
     * [[Version 1.x|Schema-Definition:-com.lawo.emberplus.micline-(Version-1)]] 
     * [[Version 2.x|Schema-Definition:-com.lawo.emberplus.micline-(Version-2)]] 
   * [[com.lawo.emberplus.microphone.preamp|Schema-Definition:-com.lawo.emberplus.microphone.preamp-(Version-1)]]
+  * [[com.lawo.emberplus.labels|Schema-Definition:-com.lawo.emberplus.labels]] 
